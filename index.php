@@ -8,41 +8,8 @@
     <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
 </head>
 <body data-bs-theme="dark">
-<nav class="navbar bg-body-tertiary">
-  <div class="container-fluid">
-
-    <button class="navbar-toggler" type="button"
-      data-bs-toggle="offcanvas"
-      data-bs-target="#offcanvasNavbar"
-      aria-controls="offcanvasNavbar">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <a class="navbar-brand" href="#">Barra Navegación</a>
-
-    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar">
-      <div class="offcanvas-header">
-        <h5 class="offcanvas-title">Menú</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
-      </div>
-
-      <div class="offcanvas-body">
-        <ul class="navbar-nav">
-          <li class="nav-item">
-            <a class="nav-link active" href="index.html">inicio</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="node_modules/registro.html">Registro</a>
-          </li>
-           <li class="nav-item">
-            <a class="nav-link" href="productios.html">Productos</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-
-  </div>
-</nav>
+<?php include 'navbar.html'
+    ?>
   
 
 <div class="contanier-fluid bg-success p-4">
